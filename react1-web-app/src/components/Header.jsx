@@ -13,7 +13,7 @@ export default function Header({theme, setTheme}) {
   return (
     <header className={theme === "light" ? "header-light" : "header-dark"}>
         <div className="logo">
-            {/* ข้อความชื่อแอพ */}
+           
             <span>My Application</span>
         </div>
         

@@ -4,19 +4,18 @@ header {
     align-items: center;
     padding: 20px 0;
     margin-bottom: 30px;
-    border-bottom: 1px solid #e0e0e0; /* เส้นขีดคั่นบางๆ ด้านล่าง */
+    border-bottom: 1px solid #e0e0e0;
 }
 
 .logo span {
-    font-family: "Times New Roman", Times, serif; /* ฟอนต์แบบในรูป */
+    font-family: "Times New Roman", Times, serif;
     font-size: 32px;
     font-weight: bold;
     color: #000;
 }
 
 .toggle-btn {
-    background-color: #0022cc; /* สีน้ำเงินเข้ม */
-    color: white;
+    background-color: #0022cc;
     border: none;
     padding: 8px 16px;
     border-radius: 5px;
@@ -29,7 +28,6 @@ header {
     background-color: #0019a3;
 }
 
-/* Dark Mode Support */
 .header-dark {
     border-bottom: 1px solid #444;
 }
