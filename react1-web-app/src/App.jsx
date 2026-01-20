@@ -1,57 +1,16 @@
-import { useState } from 'react'
-import './App.css'
-import Header from './components/Header'
-import AddForm from './components/AddForm'
-import Item from './components/Item'
-
+import Login from "./Login";
+import Register from "./Register";
+import "./App.css";
 function App() {
-  const [students, setStudents] = useState([
-    { id: 1, name: "เบส", gender: "Male" },
-    { id: 2, name: "ปุก", gender: "Female" },
-    { id: 3, name: "บูม", gender: "Male" },
-    { id: 4, name: "ไผ่", gender: "Female" }
-  ])
-
-  const [theme, setTheme] = useState("light")
-  const [show, setShow] = useState(true)
-
-  function deleteStudent(id) {
-    setStudents(students.filter(item => item.id !== id))
-  }
-
   return (
-    <div className={"App " + theme}>
-      <div className="container">
-        
-        <Header theme={theme} setTheme={setTheme} />
-        
-        <AddForm students={students} setStudents={setStudents} />
-
-        
-        <div className="content-card">
-            
-            
-            <div className="card-header">
-                <h3>จำนวนประชากร {students.length} คน</h3>
-                <button className="btn-toggle-show" onClick={() => setShow(!show)}>
-                    {show ? "ซ่อน" : "แสดง"}
-                </button>
-            </div>
-
-           
-            {show && (
-                <div className="student-list">
-                    {students.map((item) => (
-                        <Item key={item.id} data={item} deleteStudent={deleteStudent} />
-                    ))}
-                </div>
-            )}
-        
-        </div>
-
-      </div>
+    <div className="app">
+      <h1 className="title">Welcome to My App</h1>
+      <div className="auth-container">
+      <Login />
+      <Register/>
     </div>
-  )
+   </div>
+  );
 }
 
-export default App
+export default App;
